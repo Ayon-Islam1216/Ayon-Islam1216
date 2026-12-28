@@ -1,6 +1,6 @@
 # Hi, I'm Md Rakibul Islam Ayon 👋
 
-### CSE graduate from Dhaka · Aspiring AI Engineer
+### CSE graduate · Aspiring AI Engineer
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-1f3a5f?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-black-seven-10.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/md-rakibul-islam-ayon/)
